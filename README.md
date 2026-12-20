@@ -20,12 +20,12 @@
 | 04 | Создание репозитория в интерфейсе | [Скриншот](task04-repo-ui/solution.png) | [Условие](task04-repo-ui/README.md) |
 | 05 | Список репозиториев через API | [Отчёт](task05-repo-api/solution.md) | [Условие](task05-repo-api/README.md) |
 | 06 | Приложение и архив | [Отчёт](task06-build-app/solution.md) | [Условие](task06-build-app/README.md) |
-| 07 | Публикация артефакта | Отдельный вывод не приложен; скрипт есть в папке | [Условие](task07-upload/README.md) |
+| 07 | Публикация артефакта | [Отчёт](task07-upload/solution.md) | [Условие](task07-upload/README.md) |
 | 08 | Артефакт в интерфейсе | [Скриншот](task08-ui-artifact/solution.png) | [Условие](task08-ui-artifact/README.md) |
-| 09 | Скачивание | Отдельный вывод не приложен | [Условие](task09-download/README.md) |
-| 10 | Проверка целостности (sha256) | Отдельный вывод не приложен | [Условие](task10-verify/README.md) |
+| 09 | Скачивание | [Отчёт](task09-download/solution.md) | [Условие](task09-download/README.md) |
+| 10 | Проверка целостности (sha256) | [Отчёт](task10-verify/solution.md) | [Условие](task10-verify/README.md) |
 | 11 | Выпуск версии 1.0.1 | [Скриншот](task11-new-version/solution.png) | [Условие](task11-new-version/README.md) |
-| 12 | Паспорт артефакта через API | Отдельный вывод не приложен | [Условие](task12-file-info/README.md) |
+| 12 | Паспорт артефакта через API | [Отчёт](task12-file-info/solution.md) | [Условие](task12-file-info/README.md) |
 | 13 | Конвейер: достаём sha256 | [Отчёт](task13-pipe/solution.md) | [Условие](task13-pipe/README.md) |
 | 14 | Загрузка с проверкой суммы | [Отчёт](task14-checksum/solution.md) | [Условие](task14-checksum/README.md) |
 | 15 | Поиск по хранилищу (AQL) | [Отчёт](task15-aql/solution.md) | [Условие](task15-aql/README.md) |
