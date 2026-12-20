@@ -1,66 +1,58 @@
 # Лабораторная работа: JFrog Artifactory
 
-**Что делаем:** поднимаем свой менеджер артефактов и учимся работать
-с ним из командной строки: публиковать, скачивать, проверять,
-автоматизировать.
+Локальный стенд Artifactory, публикация и проверка артефактов, автоматизация сборки и деплоя.
 
-## Как работать
+## Результаты для проверки
 
-1. Задания лежат в папках `task01-...` … `task15-...`.
-   Выполняйте **по порядку** — каждое опирается на предыдущее.
-2. В каждой папке свой `README.md` с подробными шагами. Команды даны
-   целиком; иногда есть пропуск `____` или пометка **ВПИШИТЕ** — туда
-   подставьте своё значение (пароль, версию, одно слово).
-3. `pro01`…`pro10` — задания повышенной сложности для тех, кто закончил
-   базу. Там скрипты дописываются самостоятельнее.
-4. По каждому заданию в конце написано, что сдать в отчёт
-   (скриншот или вывод команды).
+- [Базовый уровень: задания 01–15](#базовый-уровень)
+- [PRO: задания 01–10](#уровень-pro)
+- [Запуск стенда](#запуск-стенда)
 
-## Подготовка
+В колонке «Что открыть для проверки» собраны ответы, выводы команд и скриншоты. Условия заданий вынесены в отдельную колонку. Если для задания нет отдельного вывода в репозитории, это указано в таблице.
+
+### Базовый уровень
+
+| № | Задание | Что открыть для проверки | Условие |
+|:--:|---|---|---|
+| 01 | Запуск стенда | [Отчёт](task01-run/solution.md) | [Условие](task01-run/README.md) |
+| 02 | Проверка готовности | [Отчёт](task02-health/solution.md) | [Условие](task02-health/README.md) |
+| 03 | Вход в интерфейс, смена пароля | [Скриншот](task03-login/solution.png) | [Условие](task03-login/README.md) |
+| 04 | Создание репозитория в интерфейсе | [Скриншот](task04-repo-ui/solution.png) | [Условие](task04-repo-ui/README.md) |
+| 05 | Список репозиториев через API | [Отчёт](task05-repo-api/solution.md) | [Условие](task05-repo-api/README.md) |
+| 06 | Приложение и архив | [Отчёт](task06-build-app/solution.md) | [Условие](task06-build-app/README.md) |
+| 07 | Публикация артефакта | Отдельный вывод не приложен; скрипт есть в папке | [Условие](task07-upload/README.md) |
+| 08 | Артефакт в интерфейсе | [Скриншот](task08-ui-artifact/solution.png) | [Условие](task08-ui-artifact/README.md) |
+| 09 | Скачивание | Отдельный вывод не приложен | [Условие](task09-download/README.md) |
+| 10 | Проверка целостности (sha256) | Отдельный вывод не приложен | [Условие](task10-verify/README.md) |
+| 11 | Выпуск версии 1.0.1 | [Скриншот](task11-new-version/solution.png) | [Условие](task11-new-version/README.md) |
+| 12 | Паспорт артефакта через API | Отдельный вывод не приложен | [Условие](task12-file-info/README.md) |
+| 13 | Конвейер: достаём sha256 | [Отчёт](task13-pipe/solution.md) | [Условие](task13-pipe/README.md) |
+| 14 | Загрузка с проверкой суммы | [Отчёт](task14-checksum/solution.md) | [Условие](task14-checksum/README.md) |
+| 15 | Поиск по хранилищу (AQL) | [Отчёт](task15-aql/solution.md) | [Условие](task15-aql/README.md) |
+
+### Уровень PRO
+
+| № | Задание | Что открыть для проверки | Условие |
+|:--:|---|---|---|
+| 01 | Retention: чистка старых версий | [Отчёт](pro01-cleanup/solution.md) | [Условие](pro01-cleanup/README.md) |
+| 02 | Полноценный скрипт публикации | [Отчёт](pro02-publish/solution.md) | [Условие](pro02-publish/README.md) |
+| 03 | Скрипт деплоя последней версии | [Отчёт](pro03-deploy/solution.md) | [Условие](pro03-deploy/README.md) |
+| 04 | Права доступа | [Отчёт](pro04-permissions/solution.md) | [Условие](pro04-permissions/README.md) |
+| 05 | Пароли вне кода (env, .netrc) | [Отчёт](pro05-secrets/solution.md) | [Условие](pro05-secrets/README.md) |
+| 06 | Remote-репозиторий и кэш | [Отчёт](pro06-remote/solution.md) | [Условие](pro06-remote/README.md) |
+| 07 | Virtual-репозиторий | [Отчёт](pro07-virtual/solution.md) | [Условие](pro07-virtual/README.md) |
+| 08 | Promotion: из dev в прод | [Отчёт](pro08-promotion/solution.md) | [Условие](pro08-promotion/README.md) |
+| 09 | Мини-CI/CD: publish + deploy | [Отчёт](pro09-pipeline/solution.md) | [Условие](pro09-pipeline/README.md) |
+| 10 | GitHub Actions | [Отчёт](pro10-ci/solution.md) · [Workflow](pro10-ci/publish.yml) | [Условие](pro10-ci/README.md) |
+
+## Запуск стенда
 
 ```bash
-git clone <ссылка-на-репозиторий>
+git clone https://github.com/tasmbot/artifactory-lab-students.git
 cd artifactory-lab-students
 ```
 
-Дальше — в `task01-run/README.md`.
-
-## Карта заданий
-
-**Базовый уровень**
-
-| Папка | Тема |
-|---|---|
-| `task01-run` | Запуск стенда |
-| `task02-health` | Проверка готовности |
-| `task03-login` | Вход в интерфейс, смена пароля |
-| `task04-repo-ui` | Создание репозитория в интерфейсе |
-| `task05-repo-api` | Список репозиториев через API |
-| `task06-build-app` | Приложение и архив |
-| `task07-upload` | Публикация артефакта |
-| `task08-ui-artifact` | Артефакт в интерфейсе |
-| `task09-download` | Скачивание |
-| `task10-verify` | Проверка целостности (sha256) |
-| `task11-new-version` | Выпуск версии 1.0.1 |
-| `task12-file-info` | Паспорт артефакта через API |
-| `task13-pipe` | Конвейер: достаём sha256 |
-| `task14-checksum` | Загрузка с проверкой суммы |
-| `task15-aql` | Поиск по хранилищу (AQL) |
-
-**Про-уровень**
-
-| Папка | Тема |
-|---|---|
-| `pro01-cleanup` | Retention: чистка старых версий |
-| `pro02-publish` | Полноценный скрипт публикации |
-| `pro03-deploy` | Скрипт деплоя последней версии |
-| `pro04-permissions` | Права доступа |
-| `pro05-secrets` | Пароли вне кода (env, .netrc) |
-| `pro06-remote` | Remote-репозиторий и кэш |
-| `pro07-virtual` | Virtual-репозиторий |
-| `pro08-promotion` | Promotion: из dev в прод |
-| `pro09-pipeline` | Мини-CI/CD: publish + deploy |
-| `pro10-ci` | GitHub Actions |
+[Инструкция по запуску](task01-run/README.md) · [Проверка готовности](task02-health/README.md) · [Docker Compose](docker-compose.yml)
 
 ## Оценка
 
